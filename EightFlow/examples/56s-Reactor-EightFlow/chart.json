@@ -1,0 +1,2105 @@
+{
+  "format": "EightFlow/1",
+  "source": "56s-Reactor.adofai",
+  "offsetMs": 24.0,
+  "timeOrigin": "firstHit",
+  "maxAngle": 30,
+  "maxMs": 100,
+  "intervalsMs": [
+    350,
+    220,
+    160,
+    120,
+    100,
+    80,
+    70
+  ],
+  "durationUs": 35642857,
+  "groups": [
+    {
+      "timeUs": 0,
+      "notes": [
+        {
+          "floor": 1,
+          "sourceUs": 0,
+          "sweepDeg": 0.0,
+          "gapUs": 0,
+          "bpm": 105.0,
+          "lane": 5
+        }
+      ],
+      "mainLane": 5,
+      "laneMask": 32
+    },
+    {
+      "timeUs": 1142857,
+      "notes": [
+        {
+          "floor": 2,
+          "sourceUs": 1142857,
+          "sweepDeg": 180.0,
+          "gapUs": 1142857,
+          "bpm": 52.5,
+          "lane": 2
+        }
+      ],
+      "mainLane": 2,
+      "laneMask": 4
+    },
+    {
+      "timeUs": 1428571,
+      "notes": [
+        {
+          "floor": 3,
+          "sourceUs": 1428571,
+          "sweepDeg": 180.0,
+          "gapUs": 285714,
+          "bpm": 210.0,
+          "lane": 5
+        }
+      ],
+      "mainLane": 5,
+      "laneMask": 32
+    },
+    {
+      "timeUs": 1857143,
+      "notes": [
+        {
+          "floor": 4,
+          "sourceUs": 1857143,
+          "sweepDeg": 270.0,
+          "gapUs": 428571,
+          "bpm": 210.0,
+          "lane": 5
+        }
+      ],
+      "mainLane": 5,
+      "laneMask": 32
+    },
+    {
+      "timeUs": 2285714,
+      "notes": [
+        {
+          "floor": 5,
+          "sourceUs": 2285714,
+          "sweepDeg": 270.0,
+          "gapUs": 428571,
+          "bpm": 210.0,
+          "lane": 5
+        }
+      ],
+      "mainLane": 5,
+      "laneMask": 32
+    },
+    {
+      "timeUs": 2714286,
+      "notes": [
+        {
+          "floor": 6,
+          "sourceUs": 2714286,
+          "sweepDeg": 270.0,
+          "gapUs": 428571,
+          "bpm": 210.0,
+          "lane": 2
+        }
+      ],
+      "mainLane": 2,
+      "laneMask": 4
+    },
+    {
+      "timeUs": 2857143,
+      "notes": [
+        {
+          "floor": 7,
+          "sourceUs": 2857143,
+          "sweepDeg": 90.0,
+          "gapUs": 142857,
+          "bpm": 210.0,
+          "lane": 5
+        }
+      ],
+      "mainLane": 5,
+      "laneMask": 32
+    },
+    {
+      "timeUs": 3142857,
+      "notes": [
+        {
+          "floor": 8,
+          "sourceUs": 3142857,
+          "sweepDeg": 180.0,
+          "gapUs": 285714,
+          "bpm": 210.0,
+          "lane": 2
+        }
+      ],
+      "mainLane": 2,
+      "laneMask": 4
+    },
+    {
+      "timeUs": 3428571,
+      "notes": [
+        {
+          "floor": 9,
+          "sourceUs": 3428571,
+          "sweepDeg": 180.0,
+          "gapUs": 285714,
+          "bpm": 210.0,
+          "lane": 5
+        }
+      ],
+      "mainLane": 5,
+      "laneMask": 32
+    },
+    {
+      "timeUs": 3714286,
+      "notes": [
+        {
+          "floor": 10,
+          "sourceUs": 3714286,
+          "sweepDeg": 180.0,
+          "gapUs": 285714,
+          "bpm": 210.0,
+          "lane": 2
+        }
+      ],
+      "mainLane": 2,
+      "laneMask": 4
+    },
+    {
+      "timeUs": 4000000,
+      "notes": [
+        {
+          "floor": 11,
+          "sourceUs": 4000000,
+          "sweepDeg": 180.0,
+          "gapUs": 285714,
+          "bpm": 210.0,
+          "lane": 5
+        }
+      ],
+      "mainLane": 5,
+      "laneMask": 32
+    },
+    {
+      "timeUs": 4285714,
+      "notes": [
+        {
+          "floor": 12,
+          "sourceUs": 4285714,
+          "sweepDeg": 180.0,
+          "gapUs": 285714,
+          "bpm": 210.0,
+          "lane": 2
+        }
+      ],
+      "mainLane": 2,
+      "laneMask": 4
+    },
+    {
+      "timeUs": 4571429,
+      "notes": [
+        {
+          "floor": 13,
+          "sourceUs": 4571429,
+          "sweepDeg": 180.0,
+          "gapUs": 285714,
+          "bpm": 210.0,
+          "lane": 5
+        }
+      ],
+      "mainLane": 5,
+      "laneMask": 32
+    },
+    {
+      "timeUs": 4857143,
+      "notes": [
+        {
+          "floor": 14,
+          "sourceUs": 4857143,
+          "sweepDeg": 180.0,
+          "gapUs": 285714,
+          "bpm": 210.0,
+          "lane": 5
+        }
+      ],
+      "mainLane": 5,
+      "laneMask": 32
+    },
+    {
+      "timeUs": 5285714,
+      "notes": [
+        {
+          "floor": 15,
+          "sourceUs": 5285714,
+          "sweepDeg": 270.0,
+          "gapUs": 428571,
+          "bpm": 210.0,
+          "lane": 2
+        }
+      ],
+      "mainLane": 2,
+      "laneMask": 4
+    },
+    {
+      "timeUs": 5428571,
+      "notes": [
+        {
+          "floor": 16,
+          "sourceUs": 5428571,
+          "sweepDeg": 90.0,
+          "gapUs": 142857,
+          "bpm": 210.0,
+          "lane": 5
+        }
+      ],
+      "mainLane": 5,
+      "laneMask": 32
+    },
+    {
+      "timeUs": 5857143,
+      "notes": [
+        {
+          "floor": 17,
+          "sourceUs": 5857143,
+          "sweepDeg": 270.0,
+          "gapUs": 428571,
+          "bpm": 210.0,
+          "lane": 2
+        }
+      ],
+      "mainLane": 2,
+      "laneMask": 4
+    },
+    {
+      "timeUs": 6000000,
+      "notes": [
+        {
+          "floor": 18,
+          "sourceUs": 6000000,
+          "sweepDeg": 90.0,
+          "gapUs": 142857,
+          "bpm": 210.0,
+          "lane": 5
+        }
+      ],
+      "mainLane": 5,
+      "laneMask": 32
+    },
+    {
+      "timeUs": 6285714,
+      "notes": [
+        {
+          "floor": 19,
+          "sourceUs": 6285714,
+          "sweepDeg": 180.0,
+          "gapUs": 285714,
+          "bpm": 210.0,
+          "lane": 2
+        }
+      ],
+      "mainLane": 2,
+      "laneMask": 4
+    },
+    {
+      "timeUs": 6571429,
+      "notes": [
+        {
+          "floor": 20,
+          "sourceUs": 6571429,
+          "sweepDeg": 180.0,
+          "gapUs": 285714,
+          "bpm": 210.0,
+          "lane": 5
+        }
+      ],
+      "mainLane": 5,
+      "laneMask": 32
+    },
+    {
+      "timeUs": 7000000,
+      "notes": [
+        {
+          "floor": 21,
+          "sourceUs": 7000000,
+          "sweepDeg": 270.0,
+          "gapUs": 428571,
+          "bpm": 210.0,
+          "lane": 2
+        }
+      ],
+      "mainLane": 2,
+      "laneMask": 4
+    },
+    {
+      "timeUs": 7285714,
+      "notes": [
+        {
+          "floor": 22,
+          "sourceUs": 7285714,
+          "sweepDeg": 90.0,
+          "gapUs": 285714,
+          "bpm": 105.0,
+          "lane": 5
+        }
+      ],
+      "mainLane": 5,
+      "laneMask": 32
+    },
+    {
+      "timeUs": 8142857,
+      "notes": [
+        {
+          "floor": 23,
+          "sourceUs": 8142857,
+          "sweepDeg": 180.0,
+          "gapUs": 857143,
+          "bpm": 70.0,
+          "lane": 2
+        }
+      ],
+      "mainLane": 2,
+      "laneMask": 4
+    },
+    {
+      "timeUs": 8428571,
+      "notes": [
+        {
+          "floor": 24,
+          "sourceUs": 8428571,
+          "sweepDeg": 180.0,
+          "gapUs": 285714,
+          "bpm": 210.0,
+          "lane": 5
+        }
+      ],
+      "mainLane": 5,
+      "laneMask": 32
+    },
+    {
+      "timeUs": 8714286,
+      "notes": [
+        {
+          "floor": 25,
+          "sourceUs": 8714286,
+          "sweepDeg": 180.0,
+          "gapUs": 285714,
+          "bpm": 210.0,
+          "lane": 2
+        }
+      ],
+      "mainLane": 2,
+      "laneMask": 4
+    },
+    {
+      "timeUs": 9000000,
+      "notes": [
+        {
+          "floor": 26,
+          "sourceUs": 9000000,
+          "sweepDeg": 180.0,
+          "gapUs": 285714,
+          "bpm": 210.0,
+          "lane": 5
+        }
+      ],
+      "mainLane": 5,
+      "laneMask": 32
+    },
+    {
+      "timeUs": 9357143,
+      "notes": [
+        {
+          "floor": 27,
+          "sourceUs": 9357143,
+          "sweepDeg": 90.0,
+          "gapUs": 357143,
+          "bpm": 84.0,
+          "lane": 5
+        }
+      ],
+      "mainLane": 5,
+      "laneMask": 32
+    },
+    {
+      "timeUs": 9928571,
+      "notes": [
+        {
+          "floor": 28,
+          "sourceUs": 9928571,
+          "sweepDeg": 180.0,
+          "gapUs": 571429,
+          "bpm": 105.0,
+          "lane": 5
+        }
+      ],
+      "mainLane": 5,
+      "laneMask": 32
+    },
+    {
+      "timeUs": 10500000,
+      "notes": [
+        {
+          "floor": 29,
+          "sourceUs": 10500000,
+          "sweepDeg": 180.0,
+          "gapUs": 571429,
+          "bpm": 105.0,
+          "lane": 2
+        }
+      ],
+      "mainLane": 2,
+      "laneMask": 4
+    },
+    {
+      "timeUs": 10785714,
+      "notes": [
+        {
+          "floor": 30,
+          "sourceUs": 10785714,
+          "sweepDeg": 180.0,
+          "gapUs": 285714,
+          "bpm": 210.0,
+          "lane": 5
+        }
+      ],
+      "mainLane": 5,
+      "laneMask": 32
+    },
+    {
+      "timeUs": 10928571,
+      "notes": [
+        {
+          "floor": 31,
+          "sourceUs": 10928571,
+          "sweepDeg": 90.0,
+          "gapUs": 142857,
+          "bpm": 210.0,
+          "lane": 5
+        }
+      ],
+      "mainLane": 5,
+      "laneMask": 32
+    },
+    {
+      "timeUs": 11357143,
+      "notes": [
+        {
+          "floor": 32,
+          "sourceUs": 11357143,
+          "sweepDeg": 270.0,
+          "gapUs": 428571,
+          "bpm": 210.0,
+          "lane": 5
+        }
+      ],
+      "mainLane": 5,
+      "laneMask": 32
+    },
+    {
+      "timeUs": 11785714,
+      "notes": [
+        {
+          "floor": 33,
+          "sourceUs": 11785714,
+          "sweepDeg": 270.0,
+          "gapUs": 428571,
+          "bpm": 210.0,
+          "lane": 2
+        }
+      ],
+      "mainLane": 2,
+      "laneMask": 4
+    },
+    {
+      "timeUs": 11928571,
+      "notes": [
+        {
+          "floor": 34,
+          "sourceUs": 11928571,
+          "sweepDeg": 90.0,
+          "gapUs": 142857,
+          "bpm": 210.0,
+          "lane": 5
+        }
+      ],
+      "mainLane": 5,
+      "laneMask": 32
+    },
+    {
+      "timeUs": 12214286,
+      "notes": [
+        {
+          "floor": 35,
+          "sourceUs": 12214286,
+          "sweepDeg": 180.0,
+          "gapUs": 285714,
+          "bpm": 210.0,
+          "lane": 5
+        }
+      ],
+      "mainLane": 5,
+      "laneMask": 32
+    },
+    {
+      "timeUs": 12642857,
+      "notes": [
+        {
+          "floor": 36,
+          "sourceUs": 12642857,
+          "sweepDeg": 270.0,
+          "gapUs": 428571,
+          "bpm": 210.0,
+          "lane": 5
+        }
+      ],
+      "mainLane": 5,
+      "laneMask": 32
+    },
+    {
+      "timeUs": 13071429,
+      "notes": [
+        {
+          "floor": 37,
+          "sourceUs": 13071429,
+          "sweepDeg": 270.0,
+          "gapUs": 428571,
+          "bpm": 210.0,
+          "lane": 2
+        }
+      ],
+      "mainLane": 2,
+      "laneMask": 4
+    },
+    {
+      "timeUs": 13214286,
+      "notes": [
+        {
+          "floor": 38,
+          "sourceUs": 13214286,
+          "sweepDeg": 90.0,
+          "gapUs": 142857,
+          "bpm": 210.0,
+          "lane": 5
+        }
+      ],
+      "mainLane": 5,
+      "laneMask": 32
+    },
+    {
+      "timeUs": 13642857,
+      "notes": [
+        {
+          "floor": 39,
+          "sourceUs": 13642857,
+          "sweepDeg": 270.0,
+          "gapUs": 428571,
+          "bpm": 210.0,
+          "lane": 2
+        }
+      ],
+      "mainLane": 2,
+      "laneMask": 4
+    },
+    {
+      "timeUs": 13785714,
+      "notes": [
+        {
+          "floor": 40,
+          "sourceUs": 13785714,
+          "sweepDeg": 90.0,
+          "gapUs": 142857,
+          "bpm": 210.0,
+          "lane": 5
+        }
+      ],
+      "mainLane": 5,
+      "laneMask": 32
+    },
+    {
+      "timeUs": 13928571,
+      "notes": [
+        {
+          "floor": 41,
+          "sourceUs": 13928571,
+          "sweepDeg": 90.0,
+          "gapUs": 142857,
+          "bpm": 210.0,
+          "lane": 2
+        }
+      ],
+      "mainLane": 2,
+      "laneMask": 4
+    },
+    {
+      "timeUs": 14214286,
+      "notes": [
+        {
+          "floor": 42,
+          "sourceUs": 14214286,
+          "sweepDeg": 180.0,
+          "gapUs": 285714,
+          "bpm": 210.0,
+          "lane": 5
+        }
+      ],
+      "mainLane": 5,
+      "laneMask": 32
+    },
+    {
+      "timeUs": 14500000,
+      "notes": [
+        {
+          "floor": 43,
+          "sourceUs": 14500000,
+          "sweepDeg": 180.0,
+          "gapUs": 285714,
+          "bpm": 210.0,
+          "lane": 2
+        }
+      ],
+      "mainLane": 2,
+      "laneMask": 4
+    },
+    {
+      "timeUs": 14785714,
+      "notes": [
+        {
+          "floor": 44,
+          "sourceUs": 14785714,
+          "sweepDeg": 180.0,
+          "gapUs": 285714,
+          "bpm": 210.0,
+          "lane": 5
+        }
+      ],
+      "mainLane": 5,
+      "laneMask": 32
+    },
+    {
+      "timeUs": 14928571,
+      "notes": [
+        {
+          "floor": 45,
+          "sourceUs": 14928571,
+          "sweepDeg": 90.0,
+          "gapUs": 142857,
+          "bpm": 210.0,
+          "lane": 2
+        }
+      ],
+      "mainLane": 2,
+      "laneMask": 4
+    },
+    {
+      "timeUs": 15071429,
+      "notes": [
+        {
+          "floor": 46,
+          "sourceUs": 15071429,
+          "sweepDeg": 90.0,
+          "gapUs": 142857,
+          "bpm": 210.0,
+          "lane": 5
+        }
+      ],
+      "mainLane": 5,
+      "laneMask": 32
+    },
+    {
+      "timeUs": 15357143,
+      "notes": [
+        {
+          "floor": 47,
+          "sourceUs": 15357143,
+          "sweepDeg": 180.0,
+          "gapUs": 285714,
+          "bpm": 210.0,
+          "lane": 2
+        }
+      ],
+      "mainLane": 2,
+      "laneMask": 4
+    },
+    {
+      "timeUs": 15642857,
+      "notes": [
+        {
+          "floor": 48,
+          "sourceUs": 15642857,
+          "sweepDeg": 180.0,
+          "gapUs": 285714,
+          "bpm": 210.0,
+          "lane": 5
+        }
+      ],
+      "mainLane": 5,
+      "laneMask": 32
+    },
+    {
+      "timeUs": 15928571,
+      "notes": [
+        {
+          "floor": 49,
+          "sourceUs": 15928571,
+          "sweepDeg": 180.0,
+          "gapUs": 285714,
+          "bpm": 210.0,
+          "lane": 2
+        }
+      ],
+      "mainLane": 2,
+      "laneMask": 4
+    },
+    {
+      "timeUs": 16071429,
+      "notes": [
+        {
+          "floor": 50,
+          "sourceUs": 16071429,
+          "sweepDeg": 90.0,
+          "gapUs": 142857,
+          "bpm": 210.0,
+          "lane": 5
+        }
+      ],
+      "mainLane": 5,
+      "laneMask": 32
+    },
+    {
+      "timeUs": 16214286,
+      "notes": [
+        {
+          "floor": 51,
+          "sourceUs": 16214286,
+          "sweepDeg": 90.0,
+          "gapUs": 142857,
+          "bpm": 210.0,
+          "lane": 2
+        }
+      ],
+      "mainLane": 2,
+      "laneMask": 4
+    },
+    {
+      "timeUs": 16500000,
+      "notes": [
+        {
+          "floor": 52,
+          "sourceUs": 16500000,
+          "sweepDeg": 180.0,
+          "gapUs": 285714,
+          "bpm": 210.0,
+          "lane": 5
+        }
+      ],
+      "mainLane": 5,
+      "laneMask": 32
+    },
+    {
+      "timeUs": 16785714,
+      "notes": [
+        {
+          "floor": 53,
+          "sourceUs": 16785714,
+          "sweepDeg": 180.0,
+          "gapUs": 285714,
+          "bpm": 210.0,
+          "lane": 2
+        }
+      ],
+      "mainLane": 2,
+      "laneMask": 4
+    },
+    {
+      "timeUs": 16928571,
+      "notes": [
+        {
+          "floor": 54,
+          "sourceUs": 16928571,
+          "sweepDeg": 90.0,
+          "gapUs": 142857,
+          "bpm": 210.0,
+          "lane": 5
+        }
+      ],
+      "mainLane": 5,
+      "laneMask": 32
+    },
+    {
+      "timeUs": 17071429,
+      "notes": [
+        {
+          "floor": 55,
+          "sourceUs": 17071429,
+          "sweepDeg": 90.0,
+          "gapUs": 142857,
+          "bpm": 210.0,
+          "lane": 2
+        }
+      ],
+      "mainLane": 2,
+      "laneMask": 4
+    },
+    {
+      "timeUs": 17357143,
+      "notes": [
+        {
+          "floor": 56,
+          "sourceUs": 17357143,
+          "sweepDeg": 180.0,
+          "gapUs": 285714,
+          "bpm": 210.0,
+          "lane": 5
+        }
+      ],
+      "mainLane": 5,
+      "laneMask": 32
+    },
+    {
+      "timeUs": 17785714,
+      "notes": [
+        {
+          "floor": 57,
+          "sourceUs": 17785714,
+          "sweepDeg": 270.0,
+          "gapUs": 428571,
+          "bpm": 210.0,
+          "lane": 2
+        }
+      ],
+      "mainLane": 2,
+      "laneMask": 4
+    },
+    {
+      "timeUs": 17928571,
+      "notes": [
+        {
+          "floor": 58,
+          "sourceUs": 17928571,
+          "sweepDeg": 90.0,
+          "gapUs": 142857,
+          "bpm": 210.0,
+          "lane": 5
+        }
+      ],
+      "mainLane": 5,
+      "laneMask": 32
+    },
+    {
+      "timeUs": 18214286,
+      "notes": [
+        {
+          "floor": 59,
+          "sourceUs": 18214286,
+          "sweepDeg": 180.0,
+          "gapUs": 285714,
+          "bpm": 210.0,
+          "lane": 2
+        }
+      ],
+      "mainLane": 2,
+      "laneMask": 4
+    },
+    {
+      "timeUs": 18357143,
+      "notes": [
+        {
+          "floor": 60,
+          "sourceUs": 18357143,
+          "sweepDeg": 90.0,
+          "gapUs": 142857,
+          "bpm": 210.0,
+          "lane": 5
+        }
+      ],
+      "mainLane": 5,
+      "laneMask": 32
+    },
+    {
+      "timeUs": 18500000,
+      "notes": [
+        {
+          "floor": 61,
+          "sourceUs": 18500000,
+          "sweepDeg": 90.0,
+          "gapUs": 142857,
+          "bpm": 210.0,
+          "lane": 2
+        }
+      ],
+      "mainLane": 2,
+      "laneMask": 4
+    },
+    {
+      "timeUs": 18785714,
+      "notes": [
+        {
+          "floor": 62,
+          "sourceUs": 18785714,
+          "sweepDeg": 180.0,
+          "gapUs": 285714,
+          "bpm": 210.0,
+          "lane": 5
+        }
+      ],
+      "mainLane": 5,
+      "laneMask": 32
+    },
+    {
+      "timeUs": 19071429,
+      "notes": [
+        {
+          "floor": 63,
+          "sourceUs": 19071429,
+          "sweepDeg": 180.0,
+          "gapUs": 285714,
+          "bpm": 210.0,
+          "lane": 2
+        }
+      ],
+      "mainLane": 2,
+      "laneMask": 4
+    },
+    {
+      "timeUs": 19357143,
+      "notes": [
+        {
+          "floor": 64,
+          "sourceUs": 19357143,
+          "sweepDeg": 180.0,
+          "gapUs": 285714,
+          "bpm": 210.0,
+          "lane": 5
+        }
+      ],
+      "mainLane": 5,
+      "laneMask": 32
+    },
+    {
+      "timeUs": 19500000,
+      "notes": [
+        {
+          "floor": 65,
+          "sourceUs": 19500000,
+          "sweepDeg": 90.0,
+          "gapUs": 142857,
+          "bpm": 210.0,
+          "lane": 2
+        }
+      ],
+      "mainLane": 2,
+      "laneMask": 4
+    },
+    {
+      "timeUs": 19642857,
+      "notes": [
+        {
+          "floor": 66,
+          "sourceUs": 19642857,
+          "sweepDeg": 90.0,
+          "gapUs": 142857,
+          "bpm": 210.0,
+          "lane": 5
+        }
+      ],
+      "mainLane": 5,
+      "laneMask": 32
+    },
+    {
+      "timeUs": 19928571,
+      "notes": [
+        {
+          "floor": 67,
+          "sourceUs": 19928571,
+          "sweepDeg": 180.0,
+          "gapUs": 285714,
+          "bpm": 210.0,
+          "lane": 5
+        }
+      ],
+      "mainLane": 5,
+      "laneMask": 32
+    },
+    {
+      "timeUs": 20357143,
+      "notes": [
+        {
+          "floor": 68,
+          "sourceUs": 20357143,
+          "sweepDeg": 270.0,
+          "gapUs": 428571,
+          "bpm": 210.0,
+          "lane": 2
+        }
+      ],
+      "mainLane": 2,
+      "laneMask": 4
+    },
+    {
+      "timeUs": 20500000,
+      "notes": [
+        {
+          "floor": 69,
+          "sourceUs": 20500000,
+          "sweepDeg": 90.0,
+          "gapUs": 142857,
+          "bpm": 210.0,
+          "lane": 5
+        }
+      ],
+      "mainLane": 5,
+      "laneMask": 32
+    },
+    {
+      "timeUs": 20785714,
+      "notes": [
+        {
+          "floor": 70,
+          "sourceUs": 20785714,
+          "sweepDeg": 180.0,
+          "gapUs": 285714,
+          "bpm": 210.0,
+          "lane": 2
+        }
+      ],
+      "mainLane": 2,
+      "laneMask": 4
+    },
+    {
+      "timeUs": 20928571,
+      "notes": [
+        {
+          "floor": 71,
+          "sourceUs": 20928571,
+          "sweepDeg": 90.0,
+          "gapUs": 142857,
+          "bpm": 210.0,
+          "lane": 5
+        }
+      ],
+      "mainLane": 5,
+      "laneMask": 32
+    },
+    {
+      "timeUs": 21071429,
+      "notes": [
+        {
+          "floor": 72,
+          "sourceUs": 21071429,
+          "sweepDeg": 90.0,
+          "gapUs": 142857,
+          "bpm": 210.0,
+          "lane": 2
+        }
+      ],
+      "mainLane": 2,
+      "laneMask": 4
+    },
+    {
+      "timeUs": 21357143,
+      "notes": [
+        {
+          "floor": 73,
+          "sourceUs": 21357143,
+          "sweepDeg": 180.0,
+          "gapUs": 285714,
+          "bpm": 210.0,
+          "lane": 5
+        }
+      ],
+      "mainLane": 5,
+      "laneMask": 32
+    },
+    {
+      "timeUs": 21642857,
+      "notes": [
+        {
+          "floor": 74,
+          "sourceUs": 21642857,
+          "sweepDeg": 180.0,
+          "gapUs": 285714,
+          "bpm": 210.0,
+          "lane": 2
+        }
+      ],
+      "mainLane": 2,
+      "laneMask": 4
+    },
+    {
+      "timeUs": 21785714,
+      "notes": [
+        {
+          "floor": 75,
+          "sourceUs": 21785714,
+          "sweepDeg": 90.0,
+          "gapUs": 142857,
+          "bpm": 210.0,
+          "lane": 5
+        }
+      ],
+      "mainLane": 5,
+      "laneMask": 32
+    },
+    {
+      "timeUs": 21928571,
+      "notes": [
+        {
+          "floor": 76,
+          "sourceUs": 21928571,
+          "sweepDeg": 90.0,
+          "gapUs": 142857,
+          "bpm": 210.0,
+          "lane": 2
+        }
+      ],
+      "mainLane": 2,
+      "laneMask": 4
+    },
+    {
+      "timeUs": 22214286,
+      "notes": [
+        {
+          "floor": 77,
+          "sourceUs": 22214286,
+          "sweepDeg": 180.0,
+          "gapUs": 285714,
+          "bpm": 210.0,
+          "lane": 5
+        }
+      ],
+      "mainLane": 5,
+      "laneMask": 32
+    },
+    {
+      "timeUs": 22357143,
+      "notes": [
+        {
+          "floor": 78,
+          "sourceUs": 22357143,
+          "sweepDeg": 90.0,
+          "gapUs": 142857,
+          "bpm": 210.0,
+          "lane": 2
+        }
+      ],
+      "mainLane": 2,
+      "laneMask": 4
+    },
+    {
+      "timeUs": 22500000,
+      "notes": [
+        {
+          "floor": 79,
+          "sourceUs": 22500000,
+          "sweepDeg": 90.0,
+          "gapUs": 142857,
+          "bpm": 210.0,
+          "lane": 5
+        }
+      ],
+      "mainLane": 5,
+      "laneMask": 32
+    },
+    {
+      "timeUs": 22785714,
+      "notes": [
+        {
+          "floor": 80,
+          "sourceUs": 22785714,
+          "sweepDeg": 180.0,
+          "gapUs": 285714,
+          "bpm": 210.0,
+          "lane": 2
+        }
+      ],
+      "mainLane": 2,
+      "laneMask": 4
+    },
+    {
+      "timeUs": 22928571,
+      "notes": [
+        {
+          "floor": 81,
+          "sourceUs": 22928571,
+          "sweepDeg": 90.0,
+          "gapUs": 142857,
+          "bpm": 210.0,
+          "lane": 5
+        }
+      ],
+      "mainLane": 5,
+      "laneMask": 32
+    },
+    {
+      "timeUs": 23071429,
+      "notes": [
+        {
+          "floor": 82,
+          "sourceUs": 23071429,
+          "sweepDeg": 90.0,
+          "gapUs": 142857,
+          "bpm": 210.0,
+          "lane": 2
+        }
+      ],
+      "mainLane": 2,
+      "laneMask": 4
+    },
+    {
+      "timeUs": 23357143,
+      "notes": [
+        {
+          "floor": 83,
+          "sourceUs": 23357143,
+          "sweepDeg": 180.0,
+          "gapUs": 285714,
+          "bpm": 210.0,
+          "lane": 5
+        }
+      ],
+      "mainLane": 5,
+      "laneMask": 32
+    },
+    {
+      "timeUs": 23500000,
+      "notes": [
+        {
+          "floor": 84,
+          "sourceUs": 23500000,
+          "sweepDeg": 90.0,
+          "gapUs": 142857,
+          "bpm": 210.0,
+          "lane": 2
+        }
+      ],
+      "mainLane": 2,
+      "laneMask": 4
+    },
+    {
+      "timeUs": 23642857,
+      "notes": [
+        {
+          "floor": 85,
+          "sourceUs": 23642857,
+          "sweepDeg": 90.0,
+          "gapUs": 142857,
+          "bpm": 210.0,
+          "lane": 5
+        }
+      ],
+      "mainLane": 5,
+      "laneMask": 32
+    },
+    {
+      "timeUs": 23928571,
+      "notes": [
+        {
+          "floor": 86,
+          "sourceUs": 23928571,
+          "sweepDeg": 180.0,
+          "gapUs": 285714,
+          "bpm": 210.0,
+          "lane": 2
+        }
+      ],
+      "mainLane": 2,
+      "laneMask": 4
+    },
+    {
+      "timeUs": 24071429,
+      "notes": [
+        {
+          "floor": 87,
+          "sourceUs": 24071429,
+          "sweepDeg": 90.0,
+          "gapUs": 142857,
+          "bpm": 210.0,
+          "lane": 5
+        }
+      ],
+      "mainLane": 5,
+      "laneMask": 32
+    },
+    {
+      "timeUs": 24357143,
+      "notes": [
+        {
+          "floor": 88,
+          "sourceUs": 24357143,
+          "sweepDeg": 90.0,
+          "gapUs": 285714,
+          "bpm": 105.0,
+          "lane": 2
+        }
+      ],
+      "mainLane": 2,
+      "laneMask": 4
+    },
+    {
+      "timeUs": 24642857,
+      "notes": [
+        {
+          "floor": 89,
+          "sourceUs": 24642857,
+          "sweepDeg": 180.0,
+          "gapUs": 285714,
+          "bpm": 210.0,
+          "lane": 5
+        }
+      ],
+      "mainLane": 5,
+      "laneMask": 32
+    },
+    {
+      "timeUs": 24928571,
+      "notes": [
+        {
+          "floor": 90,
+          "sourceUs": 24928571,
+          "sweepDeg": 180.0,
+          "gapUs": 285714,
+          "bpm": 210.0,
+          "lane": 2
+        }
+      ],
+      "mainLane": 2,
+      "laneMask": 4
+    },
+    {
+      "timeUs": 25071429,
+      "notes": [
+        {
+          "floor": 91,
+          "sourceUs": 25071429,
+          "sweepDeg": 90.0,
+          "gapUs": 142857,
+          "bpm": 210.0,
+          "lane": 5
+        }
+      ],
+      "mainLane": 5,
+      "laneMask": 32
+    },
+    {
+      "timeUs": 25214286,
+      "notes": [
+        {
+          "floor": 92,
+          "sourceUs": 25214286,
+          "sweepDeg": 90.0,
+          "gapUs": 142857,
+          "bpm": 210.0,
+          "lane": 2
+        }
+      ],
+      "mainLane": 2,
+      "laneMask": 4
+    },
+    {
+      "timeUs": 25500000,
+      "notes": [
+        {
+          "floor": 93,
+          "sourceUs": 25500000,
+          "sweepDeg": 180.0,
+          "gapUs": 285714,
+          "bpm": 210.0,
+          "lane": 5
+        }
+      ],
+      "mainLane": 5,
+      "laneMask": 32
+    },
+    {
+      "timeUs": 25785714,
+      "notes": [
+        {
+          "floor": 94,
+          "sourceUs": 25785714,
+          "sweepDeg": 180.0,
+          "gapUs": 285714,
+          "bpm": 210.0,
+          "lane": 2
+        }
+      ],
+      "mainLane": 2,
+      "laneMask": 4
+    },
+    {
+      "timeUs": 26071429,
+      "notes": [
+        {
+          "floor": 95,
+          "sourceUs": 26071429,
+          "sweepDeg": 180.0,
+          "gapUs": 285714,
+          "bpm": 210.0,
+          "lane": 5
+        }
+      ],
+      "mainLane": 5,
+      "laneMask": 32
+    },
+    {
+      "timeUs": 26214286,
+      "notes": [
+        {
+          "floor": 96,
+          "sourceUs": 26214286,
+          "sweepDeg": 90.0,
+          "gapUs": 142857,
+          "bpm": 210.0,
+          "lane": 2
+        }
+      ],
+      "mainLane": 2,
+      "laneMask": 4
+    },
+    {
+      "timeUs": 26357143,
+      "notes": [
+        {
+          "floor": 97,
+          "sourceUs": 26357143,
+          "sweepDeg": 90.0,
+          "gapUs": 142857,
+          "bpm": 210.0,
+          "lane": 5
+        }
+      ],
+      "mainLane": 5,
+      "laneMask": 32
+    },
+    {
+      "timeUs": 26785714,
+      "notes": [
+        {
+          "floor": 98,
+          "sourceUs": 26785714,
+          "sweepDeg": 270.0,
+          "gapUs": 428571,
+          "bpm": 210.0,
+          "lane": 2
+        }
+      ],
+      "mainLane": 2,
+      "laneMask": 4
+    },
+    {
+      "timeUs": 26928571,
+      "notes": [
+        {
+          "floor": 99,
+          "sourceUs": 26928571,
+          "sweepDeg": 90.0,
+          "gapUs": 142857,
+          "bpm": 210.0,
+          "lane": 5
+        }
+      ],
+      "mainLane": 5,
+      "laneMask": 32
+    },
+    {
+      "timeUs": 27214286,
+      "notes": [
+        {
+          "floor": 100,
+          "sourceUs": 27214286,
+          "sweepDeg": 180.0,
+          "gapUs": 285714,
+          "bpm": 210.0,
+          "lane": 2
+        }
+      ],
+      "mainLane": 2,
+      "laneMask": 4
+    },
+    {
+      "timeUs": 27357143,
+      "notes": [
+        {
+          "floor": 101,
+          "sourceUs": 27357143,
+          "sweepDeg": 90.0,
+          "gapUs": 142857,
+          "bpm": 210.0,
+          "lane": 5
+        }
+      ],
+      "mainLane": 5,
+      "laneMask": 32
+    },
+    {
+      "timeUs": 27785714,
+      "notes": [
+        {
+          "floor": 102,
+          "sourceUs": 27785714,
+          "sweepDeg": 270.0,
+          "gapUs": 428571,
+          "bpm": 210.0,
+          "lane": 2
+        }
+      ],
+      "mainLane": 2,
+      "laneMask": 4
+    },
+    {
+      "timeUs": 27928571,
+      "notes": [
+        {
+          "floor": 103,
+          "sourceUs": 27928571,
+          "sweepDeg": 90.0,
+          "gapUs": 142857,
+          "bpm": 210.0,
+          "lane": 5
+        }
+      ],
+      "mainLane": 5,
+      "laneMask": 32
+    },
+    {
+      "timeUs": 28357143,
+      "notes": [
+        {
+          "floor": 104,
+          "sourceUs": 28357143,
+          "sweepDeg": 270.0,
+          "gapUs": 428571,
+          "bpm": 210.0,
+          "lane": 2
+        }
+      ],
+      "mainLane": 2,
+      "laneMask": 4
+    },
+    {
+      "timeUs": 28500000,
+      "notes": [
+        {
+          "floor": 105,
+          "sourceUs": 28500000,
+          "sweepDeg": 90.0,
+          "gapUs": 142857,
+          "bpm": 210.0,
+          "lane": 5
+        }
+      ],
+      "mainLane": 5,
+      "laneMask": 32
+    },
+    {
+      "timeUs": 28642857,
+      "notes": [
+        {
+          "floor": 106,
+          "sourceUs": 28642857,
+          "sweepDeg": 90.0,
+          "gapUs": 142857,
+          "bpm": 210.0,
+          "lane": 3
+        }
+      ],
+      "mainLane": 3,
+      "laneMask": 8
+    },
+    {
+      "timeUs": 28785714,
+      "notes": [
+        {
+          "floor": 107,
+          "sourceUs": 28785714,
+          "sweepDeg": 90.0,
+          "gapUs": 142857,
+          "bpm": 210.0,
+          "lane": 4
+        }
+      ],
+      "mainLane": 4,
+      "laneMask": 16
+    },
+    {
+      "timeUs": 28928571,
+      "notes": [
+        {
+          "floor": 108,
+          "sourceUs": 28928571,
+          "sweepDeg": 90.0,
+          "gapUs": 142857,
+          "bpm": 210.0,
+          "lane": 2
+        }
+      ],
+      "mainLane": 2,
+      "laneMask": 4
+    },
+    {
+      "timeUs": 29214286,
+      "notes": [
+        {
+          "floor": 109,
+          "sourceUs": 29214286,
+          "sweepDeg": 180.0,
+          "gapUs": 285714,
+          "bpm": 210.0,
+          "lane": 5
+        }
+      ],
+      "mainLane": 5,
+      "laneMask": 32
+    },
+    {
+      "timeUs": 29357143,
+      "notes": [
+        {
+          "floor": 110,
+          "sourceUs": 29357143,
+          "sweepDeg": 90.0,
+          "gapUs": 142857,
+          "bpm": 210.0,
+          "lane": 2
+        }
+      ],
+      "mainLane": 2,
+      "laneMask": 4
+    },
+    {
+      "timeUs": 29500000,
+      "notes": [
+        {
+          "floor": 111,
+          "sourceUs": 29500000,
+          "sweepDeg": 90.0,
+          "gapUs": 142857,
+          "bpm": 210.0,
+          "lane": 5
+        }
+      ],
+      "mainLane": 5,
+      "laneMask": 32
+    },
+    {
+      "timeUs": 29785714,
+      "notes": [
+        {
+          "floor": 112,
+          "sourceUs": 29785714,
+          "sweepDeg": 180.0,
+          "gapUs": 285714,
+          "bpm": 210.0,
+          "lane": 2
+        }
+      ],
+      "mainLane": 2,
+      "laneMask": 4
+    },
+    {
+      "timeUs": 29928571,
+      "notes": [
+        {
+          "floor": 113,
+          "sourceUs": 29928571,
+          "sweepDeg": 90.0,
+          "gapUs": 142857,
+          "bpm": 210.0,
+          "lane": 5
+        }
+      ],
+      "mainLane": 5,
+      "laneMask": 32
+    },
+    {
+      "timeUs": 30071429,
+      "notes": [
+        {
+          "floor": 114,
+          "sourceUs": 30071429,
+          "sweepDeg": 90.0,
+          "gapUs": 142857,
+          "bpm": 210.0,
+          "lane": 2
+        }
+      ],
+      "mainLane": 2,
+      "laneMask": 4
+    },
+    {
+      "timeUs": 30357143,
+      "notes": [
+        {
+          "floor": 115,
+          "sourceUs": 30357143,
+          "sweepDeg": 180.0,
+          "gapUs": 285714,
+          "bpm": 210.0,
+          "lane": 5
+        }
+      ],
+      "mainLane": 5,
+      "laneMask": 32
+    },
+    {
+      "timeUs": 30642857,
+      "notes": [
+        {
+          "floor": 116,
+          "sourceUs": 30642857,
+          "sweepDeg": 180.0,
+          "gapUs": 285714,
+          "bpm": 210.0,
+          "lane": 2
+        }
+      ],
+      "mainLane": 2,
+      "laneMask": 4
+    },
+    {
+      "timeUs": 30785714,
+      "notes": [
+        {
+          "floor": 117,
+          "sourceUs": 30785714,
+          "sweepDeg": 90.0,
+          "gapUs": 142857,
+          "bpm": 210.0,
+          "lane": 5
+        }
+      ],
+      "mainLane": 5,
+      "laneMask": 32
+    },
+    {
+      "timeUs": 31214286,
+      "notes": [
+        {
+          "floor": 118,
+          "sourceUs": 31214286,
+          "sweepDeg": 270.0,
+          "gapUs": 428571,
+          "bpm": 210.0,
+          "lane": 5
+        }
+      ],
+      "mainLane": 5,
+      "laneMask": 32
+    },
+    {
+      "timeUs": 31642857,
+      "notes": [
+        {
+          "floor": 119,
+          "sourceUs": 31642857,
+          "sweepDeg": 270.0,
+          "gapUs": 428571,
+          "bpm": 210.0,
+          "lane": 2
+        }
+      ],
+      "mainLane": 2,
+      "laneMask": 4
+    },
+    {
+      "timeUs": 31785714,
+      "notes": [
+        {
+          "floor": 120,
+          "sourceUs": 31785714,
+          "sweepDeg": 90.0,
+          "gapUs": 142857,
+          "bpm": 210.0,
+          "lane": 5
+        }
+      ],
+      "mainLane": 5,
+      "laneMask": 32
+    },
+    {
+      "timeUs": 32214286,
+      "notes": [
+        {
+          "floor": 121,
+          "sourceUs": 32214286,
+          "sweepDeg": 270.0,
+          "gapUs": 428571,
+          "bpm": 210.0,
+          "lane": 2
+        }
+      ],
+      "mainLane": 2,
+      "laneMask": 4
+    },
+    {
+      "timeUs": 32357143,
+      "notes": [
+        {
+          "floor": 122,
+          "sourceUs": 32357143,
+          "sweepDeg": 90.0,
+          "gapUs": 142857,
+          "bpm": 210.0,
+          "lane": 5
+        }
+      ],
+      "mainLane": 5,
+      "laneMask": 32
+    },
+    {
+      "timeUs": 32642857,
+      "notes": [
+        {
+          "floor": 123,
+          "sourceUs": 32642857,
+          "sweepDeg": 180.0,
+          "gapUs": 285714,
+          "bpm": 210.0,
+          "lane": 2
+        }
+      ],
+      "mainLane": 2,
+      "laneMask": 4
+    },
+    {
+      "timeUs": 32785714,
+      "notes": [
+        {
+          "floor": 124,
+          "sourceUs": 32785714,
+          "sweepDeg": 90.0,
+          "gapUs": 142857,
+          "bpm": 210.0,
+          "lane": 5
+        }
+      ],
+      "mainLane": 5,
+      "laneMask": 32
+    },
+    {
+      "timeUs": 32928571,
+      "notes": [
+        {
+          "floor": 125,
+          "sourceUs": 32928571,
+          "sweepDeg": 90.0,
+          "gapUs": 142857,
+          "bpm": 210.0,
+          "lane": 2
+        }
+      ],
+      "mainLane": 2,
+      "laneMask": 4
+    },
+    {
+      "timeUs": 33214286,
+      "notes": [
+        {
+          "floor": 126,
+          "sourceUs": 33214286,
+          "sweepDeg": 180.0,
+          "gapUs": 285714,
+          "bpm": 210.0,
+          "lane": 5
+        }
+      ],
+      "mainLane": 5,
+      "laneMask": 32
+    },
+    {
+      "timeUs": 33357143,
+      "notes": [
+        {
+          "floor": 127,
+          "sourceUs": 33357143,
+          "sweepDeg": 90.0,
+          "gapUs": 142857,
+          "bpm": 210.0,
+          "lane": 2
+        }
+      ],
+      "mainLane": 2,
+      "laneMask": 4
+    },
+    {
+      "timeUs": 33500000,
+      "notes": [
+        {
+          "floor": 128,
+          "sourceUs": 33500000,
+          "sweepDeg": 90.0,
+          "gapUs": 142857,
+          "bpm": 210.0,
+          "lane": 4
+        }
+      ],
+      "mainLane": 4,
+      "laneMask": 16
+    },
+    {
+      "timeUs": 33642857,
+      "notes": [
+        {
+          "floor": 129,
+          "sourceUs": 33642857,
+          "sweepDeg": 90.0,
+          "gapUs": 142857,
+          "bpm": 210.0,
+          "lane": 3
+        }
+      ],
+      "mainLane": 3,
+      "laneMask": 8
+    },
+    {
+      "timeUs": 33785714,
+      "notes": [
+        {
+          "floor": 130,
+          "sourceUs": 33785714,
+          "sweepDeg": 90.0,
+          "gapUs": 142857,
+          "bpm": 210.0,
+          "lane": 5
+        }
+      ],
+      "mainLane": 5,
+      "laneMask": 32
+    },
+    {
+      "timeUs": 34071429,
+      "notes": [
+        {
+          "floor": 131,
+          "sourceUs": 34071429,
+          "sweepDeg": 180.0,
+          "gapUs": 285714,
+          "bpm": 210.0,
+          "lane": 2
+        }
+      ],
+      "mainLane": 2,
+      "laneMask": 4
+    },
+    {
+      "timeUs": 34214286,
+      "notes": [
+        {
+          "floor": 132,
+          "sourceUs": 34214286,
+          "sweepDeg": 90.0,
+          "gapUs": 142857,
+          "bpm": 210.0,
+          "lane": 5
+        }
+      ],
+      "mainLane": 5,
+      "laneMask": 32
+    },
+    {
+      "timeUs": 34357143,
+      "notes": [
+        {
+          "floor": 133,
+          "sourceUs": 34357143,
+          "sweepDeg": 90.0,
+          "gapUs": 142857,
+          "bpm": 210.0,
+          "lane": 2
+        }
+      ],
+      "mainLane": 2,
+      "laneMask": 4
+    },
+    {
+      "timeUs": 34642857,
+      "notes": [
+        {
+          "floor": 134,
+          "sourceUs": 34642857,
+          "sweepDeg": 180.0,
+          "gapUs": 285714,
+          "bpm": 210.0,
+          "lane": 5
+        }
+      ],
+      "mainLane": 5,
+      "laneMask": 32
+    },
+    {
+      "timeUs": 34785714,
+      "notes": [
+        {
+          "floor": 135,
+          "sourceUs": 34785714,
+          "sweepDeg": 90.0,
+          "gapUs": 142857,
+          "bpm": 210.0,
+          "lane": 2
+        }
+      ],
+      "mainLane": 2,
+      "laneMask": 4
+    },
+    {
+      "timeUs": 34928571,
+      "notes": [
+        {
+          "floor": 136,
+          "sourceUs": 34928571,
+          "sweepDeg": 90.0,
+          "gapUs": 142857,
+          "bpm": 210.0,
+          "lane": 5
+        }
+      ],
+      "mainLane": 5,
+      "laneMask": 32
+    },
+    {
+      "timeUs": 35214286,
+      "notes": [
+        {
+          "floor": 137,
+          "sourceUs": 35214286,
+          "sweepDeg": 180.0,
+          "gapUs": 285714,
+          "bpm": 210.0,
+          "lane": 2
+        }
+      ],
+      "mainLane": 2,
+      "laneMask": 4
+    },
+    {
+      "timeUs": 35357143,
+      "notes": [
+        {
+          "floor": 138,
+          "sourceUs": 35357143,
+          "sweepDeg": 90.0,
+          "gapUs": 142857,
+          "bpm": 210.0,
+          "lane": 5
+        }
+      ],
+      "mainLane": 5,
+      "laneMask": 32
+    },
+    {
+      "timeUs": 35500000,
+      "notes": [
+        {
+          "floor": 139,
+          "sourceUs": 35500000,
+          "sweepDeg": 90.0,
+          "gapUs": 142857,
+          "bpm": 210.0,
+          "lane": 3
+        }
+      ],
+      "mainLane": 3,
+      "laneMask": 8
+    }
+  ]
+}

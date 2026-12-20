@@ -1,0 +1,18 @@
+LIBRARY gdi32.dll
+EXPORTS
+CreateCompatibleDC
+CreateCompatibleBitmap
+SelectObject
+DeleteObject
+DeleteDC
+CreateFontW
+SetTextColor
+SetBkMode
+GetStockObject
+SetDCBrushColor
+RoundRect
+BitBlt
+StretchBlt
+SetStretchBltMode
+
+GdiAlphaBlend

@@ -1,0 +1,12 @@
+// Unity build: the Windows build and host tests share the same implementation.
+#include "src/platform.h"
+#include "src/state.h"
+#include "src/chart.inc"
+#include "src/editor.inc"
+#include "src/window.inc"
+#include "src/playback.inc"
+#include "src/storage.inc"
+#include "src/controls.inc"
+#include "src/render.inc"
+#include "src/input.inc"
+#include "src/windows.inc"

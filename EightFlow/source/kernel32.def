@@ -1,0 +1,16 @@
+LIBRARY kernel32.dll
+EXPORTS
+ExitProcess
+GetModuleHandleW
+QueryPerformanceCounter
+QueryPerformanceFrequency
+GetEnvironmentVariableW
+GetPrivateProfileStringW
+WritePrivateProfileStringW
+
+GetModuleFileNameW
+CreateFileW
+ReadFile
+WriteFile
+CloseHandle
+MoveFileExW

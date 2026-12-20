@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+
+# Local builds and test output
+/source/eight.obj
+/source/eight.s
+/source/EightFlow.exe
+/source/test
+/source/frames
+layout.mock
+*.efsave
+view.ini
+
+# Local archives and editor backups
+*.zip
+*.bak
+*.old
+*.orig
+*~
+.DS_Store
+Thumbs.db
